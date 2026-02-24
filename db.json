@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "ren",
+      "name": "Renato"
+    },
+    {
+      "id": "gab",
+      "name": "Gabriel"
+    },
+    {
+      "id": "tony",
+      "name": "antonio"
+    },
+    {
+      "id": "teste",
+      "name": "Teste Renato"
+    },
+    {
+      "id": "teste2",
+      "name": "Teste Renato"
+    },
+    {
+      "id": "foo",
+      "name": "Foo Bar"
+    }
+  ]
+}
